@@ -1,0 +1,36 @@
+# The catalog's checks: every entry well formed and catalog.toml built from
+# them; on a pull request also the zips it adds or changes, downloaded and
+# checked (README.md's "Adding your mod").
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Entries and catalog.toml
+        run: python tools/build_catalog.py --check
+      - name: The zips of the entries changed
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          changed=$(git diff --name-only --diff-filter=AM "$BASE" HEAD -- 'mods/*.toml')
+          if [ -n "$changed" ]; then python tools/build_catalog.py --verify $changed; fi
+      - name: Every zip
+        if: github.event_name == 'workflow_dispatch'
+        run: python tools/build_catalog.py --verify

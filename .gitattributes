@@ -1,0 +1,5 @@
+# Text files LF everywhere, as Engstrom's.
+* text=auto eol=lf
+*.png binary
+*.ddt binary
+*.dat binary

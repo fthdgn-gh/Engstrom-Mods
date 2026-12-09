@@ -1,0 +1,10 @@
+id          = "ex"
+name        = "Engstrom eXtended"
+version     = "0.1.0"
+engstrom    = "0.2.1"
+author      = "The Engstrom contributors"
+description = "Engstrom's own additions to Juiced, as mods you switch on and off."
+folder      = "ex"
+url         = "https://github.com/fthdgn-gh/Engstrom-eXtended/releases/download/v0.1.0/engstrom-ex-0.1.0.zip"
+size        = 123136
+sha256      = "53d19135507c32d8dd8bf5a6432f36ede3379bd6627eed2cadb44327eba50623"
