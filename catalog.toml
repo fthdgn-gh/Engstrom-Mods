@@ -6,11 +6,11 @@ name = "Engstrom Mods"
 [[mod]]
 id = "ex"
 name = "Engstrom eXtended"
-version = "0.2.0"
+version = "0.2.1"
 engstrom = "0.2.1"
 author = "The Engstrom contributors"
 description = "Engstrom's own additions to Juiced, as mods you switch on and off."
 folder = "ex"
-url = "https://github.com/fthdgn-gh/Engstrom-eXtended/releases/download/v0.2.0/engstrom-ex-0.2.0.zip"
-size = 345509
-sha256 = "fdf7c12d35f240ca0a0208daa31278da2472b2a7c49c6d76cb71ec86bd703367"
+url = "https://github.com/fthdgn-gh/Engstrom-eXtended/releases/download/v0.2.1/engstrom-ex-0.2.1.zip"
+size = 345539
+sha256 = "e509c9952385a0b036976baf18ce14167978161fe7f1a350d1191538f964b81e"
